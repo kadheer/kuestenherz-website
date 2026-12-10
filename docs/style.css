@@ -81,7 +81,7 @@ nav {
 /* --- HERO SECTION --- */
 header {
     height: 100vh;
-    background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.85)), url('bg.jpg') center/cover no-repeat;
+    background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.85)), url('bg.jpg.jpeg') center/cover no-repeat;
     display: flex;
     flex-direction: column;
     justify-content: center;
