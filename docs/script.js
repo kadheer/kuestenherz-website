@@ -71,7 +71,9 @@ document.getElementById('enquiryForm').addEventListener('submit', async function
 
     } catch (error) {
         console.error('Error saving to database:', error);
-        alert("Es gab ein Problem beim Senden der Anfrage. Bitte versuchen Sie es später erneut.");
+        // THIS IS THE NEW LINE:
+        alert("Datenbank-Fehler: " + error.message); 
+        
         btn.innerText = "Kostenlos anfragen";
         btn.disabled = false;
     }
