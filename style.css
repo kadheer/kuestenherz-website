@@ -182,7 +182,7 @@ header {
 .service-info ul li::before { content: '✓'; color: var(--accent-green); font-weight: bold; font-size: 1.2rem; }
 
 .service-highlight {
-    background: #F0F8FF;
+    background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.85)), url('bg1.jpg.jpeg') center/cover no-repeat;
     padding: 30px;
     border-radius: var(--radius);
     border-left: 5px solid var(--primary-light);
@@ -191,7 +191,7 @@ header {
     justify-content: center;
 }
 
-.service-highlight.pflege { background: #FFF8E1; border-left: 5px solid var(--accent-gold); }
+.service-highlight.pflege { background: linear-gradient(rgba(10, 37, 64, 0.7), rgba(10, 37, 64, 0.85)), url('bg2.jpg.jpeg') center/cover no-repeat; }
 
 /* --- ENQUIRY & FORM --- */
 .enquiry-section { padding: 100px 5%; background: var(--primary-dark); color: var(--white); }
