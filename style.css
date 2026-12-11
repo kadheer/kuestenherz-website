@@ -169,7 +169,7 @@ header {
 .tab-content.active { display: block; }
 
 .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
-.service-info h3 { font-size: 1.8rem; color: var(--primary-dark); margin-bottom: 15px; }
+.service-info h3 { font-size: 1.8rem; color: var(--primary-light); margin-bottom: 15px; }
 .service-info ul { list-style: none; }
 .service-info ul li {
     padding: 10px 0;
