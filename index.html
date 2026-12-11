@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Küstenherz | Reinigung, Hauswirtschaft & Alltagsbegleitung</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Supabase SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-logo">
+            <img src="logo.png.png" alt="Küstenherz Logo">
+            <span>Küstenherz</span>
+        </div>
+        <div class="nav-links">
+            <a href="#about">Über Uns</a>
+            <a href="#services">Leistungen</a>
+            <a href="#enquiry" class="btn-nav">Jetzt Anfragen</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home">
+        <div class="hero-content">
+            <h1>Küstenherz</h1>
+            <p><span class="highlight">Reinigung, Hauswirtschaft und Alltagsbegleitung</span><br><br>
+                Ihr vielseitiger Dienstleistungsservice in Wilhelmshaven, Sande, Schortens und Umgebung.<br><br>
+                Professionelle Unterstützung für Unternehmen, Kindergärten, öffentliche Einrichtungen,
+                Ferienwohnungsvermieter sowie Senioren und Menschen mit Unterstützungsbedarf.</p>
+            <a href="#enquiry" class="btn-primary">Unverbindlich anfragen</a>
+        </div>
+    </header>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="about-text">
+            <h2>Menschlich. Zuverlässig. Nah.</h2>
+            <p>Mein Name ist <strong>Aurelija</strong> und ich habe Küstenherz mit dem Ziel gegründet, Menschen und
+                Unternehmen im Alltag spürbar zu entlasten.</p>
+            <p>Ob im gewerblichen Bereich, in sozialen Einrichtungen oder in der privaten Seniorenbetreuung: Ich stehe
+                für höchste Qualität, Diskretion und ein herzliches Miteinander.</p>
+            <p>Gemeinsam schauen wir, welche Unterstützung Sie benötigen – und finden die passende Lösung für Ihren
+                Alltag.</p>
+        </div>
+        <div class="about-image">
+            <img src="aurelija.jpg.jpeg" alt="Aurelija - Inhaberin von Küstenherz">
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION (Interactive Tabs) -->
+    <section id="services" class="services-section">
+        <div class="section-header">
+            <h2>Unsere Leistungsbereiche</h2>
+            <p>Drei starke Säulen für Ihre individuellen Anforderungen.</p>
+        </div>
+
+        <div class="tab-controls">
+            <button class="tab-btn active" onclick="openTab('tab1', this)">🏢 Gewerbliche Reinigung</button>
+            <button class="tab-btn" onclick="openTab('tab2', this)">🧸 Kitas & Küche</button>
+            <button class="tab-btn" onclick="openTab('tab3', this)">❤️ Seniorenhilfe</button>
+        </div>
+
+        <!-- Tab 1 -->
+        <div id="tab1" class="tab-content active">
+            <div class="service-grid">
+                <div class="service-info">
+                    <h3>Gewerbliche Reinigung & Gebäudereinigung</h3>
+                    <ul>
+                        <li>Büroreinigung</li>
+                        <li>Reinigung von Geschäftsräumen</li>
+                        <li>Reinigung öffentlicher Einrichtungen</li>
+                        <li>Reinigung von Ferienwohnungen und Ferienhäusern</li>
+                        <li>Treppenhausreinigung und Reinigung von Gemeinschaftsflächen</li>
+                        <li>Regelmäßige Unterhaltsreinigung</li>
+                    </ul>
+                </div>
+                <div class="service-highlight">
+                    <h4>Zuverlässig & Professionell</h4>
+                    <p>Wir sorgen für ein sauberes und einladendes Umfeld, damit Sie und Ihre Mitarbeiter sich
+                        wohlfühlen. Unsere Reinigungskräfte arbeiten gründlich, diskret und nach Ihren individuellen
+                        Zeitvorgaben.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2 -->
+        <div id="tab2" class="tab-content">
+            <div class="service-grid">
+                <div class="service-info">
+                    <h3>Kindergärten & Küchenservice</h3>
+                    <ul>
+                        <li>Reinigung von Kindergärten und Kindertagesstätten</li>
+                        <li>Küchenvertretung und Unterstützung im Küchenbereich</li>
+                        <li>Hauswirtschaftliche Tätigkeiten in Betreuungseinrichtungen</li>
+                        <li>Einhaltung von strengen Hygienevorschriften</li>
+                        <li>Arbeiten nach HACCP-Grundsätzen</li>
+                        <li>Erfahrung in der Reinigung und Küchenarbeit in sozialen Einrichtungen</li>
+                    </ul>
+                </div>
+                <div class="service-highlight">
+                    <h4>Hygiene & Fürsorge</h4>
+                    <p>In Kitas und sozialen Einrichtungen steht Sicherheit an erster Stelle. Wir unterstützen Ihr Team
+                        bei Ausfällen in der Küche oder bei der Reinigung und garantieren die Einhaltung aller
+                        gesetzlichen Hygienerichtlinien.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3 -->
+        <div id="tab3" class="tab-content">
+            <div class="service-grid">
+                <div class="service-info">
+                    <h3>Seniorenhilfe & Alltagsbegleitung</h3>
+                    <ul>
+                        <li>Unterstützung von Senioren und Menschen mit Demenz</li>
+                        <li>Alltagsbegleitung und persönliche Betreuung</li>
+                        <li>Gemeinsame Einkäufe und Besorgungsfahrten</li>
+                        <li>Begleitung zu Arztterminen</li>
+                        <li>Unterstützung bei alltäglichen Erledigungen</li>
+                        <li>Reinigung und hauswirtschaftliche Unterstützung im häuslichen Umfeld</li>
+                        <li>Förderung der Selbstständigkeit und des Verbleibs im eigenen Zuhause</li>
+                    </ul>
+                </div>
+                <div class="service-highlight pflege">
+                    <h4>💡 Abrechnung über die Pflegekasse</h4>
+                    <p><strong>Anerkannte Unterstützungsleistungen</strong> können unter den gesetzlichen
+                        Voraussetzungen über den Entlastungsbetrag der Pflegekasse <strong>(§§ 45a und 45b SGB
+                            XI)</strong> abgerechnet werden. Sprechen Sie mich einfach an – ich berate Sie gerne zu
+                        Ihren Möglichkeiten.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ENQUIRY SECTION -->
+    <section id="enquiry" class="enquiry-section">
+        <div class="enquiry-container">
+            <div class="contact-info">
+                <h2>Lassen Sie uns sprechen.</h2>
+                <p>Sie haben Fragen zu unseren Leistungen oder möchten ein unverbindliches Angebot? Ich freue mich auf
+                    Ihre Nachricht.</p>
+
+                <div class="info-block">
+                    <div class="info-icon">👤</div>
+                    <div class="info-text">
+                        <h4>Ihre Ansprechpartnerin</h4>
+                        <p>Aurelija</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <div class="info-icon">📞</div>
+                    <div class="info-text">
+                        <h4>Telefon</h4>
+                        <p>01556 0220609</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <div class="info-icon">✉️</div>
+                    <div class="info-text">
+                        <h4>E-Mail</h4>
+                        <p>kontakt@kuestenherz-wilhelmshaven.de</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <div class="info-icon">📍</div>
+                    <div class="info-text">
+                        <h4>Einsatzgebiet</h4>
+                        <p>Wilhelmshaven, Sande, Schortens & Umgebung</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-card">
+                <h3>Anfrage senden</h3>
+                <form id="enquiryForm">
+                    <div class="form-group">
+                        <label for="name">Name / Firma *</label>
+                        <input type="text" id="name" required placeholder="Ihr Name oder Firmenname">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-Mail-Adresse *</label>
+                        <input type="email" id="email" required placeholder="ihre@email.de">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefonnummer *</label>
+                        <input type="tel" id="phone" required placeholder="Ihre Telefonnummer">
+                    </div>
+
+                    <!-- MULTI-SELECT CHECKBOXES -->
+                    <div class="form-group">
+                        <label>Interesse an folgenden Dienstleistungen (Mehrfachauswahl möglich): *</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-card">
+                                <input type="checkbox" name="dienstleistungen" value="Gebäudereinigung">
+                                <span>🏢 Gewerbliche Reinigung</span>
+                            </label>
+                            <label class="checkbox-card">
+                                <input type="checkbox" name="dienstleistungen" value="KitaService">
+                                <span>🧸 Kindergärten & Küche</span>
+                            </label>
+                            <label class="checkbox-card">
+                                <input type="checkbox" name="dienstleistungen" value="Seniorenhilfe">
+                                <span>❤️ Seniorenhilfe</span>
+                            </label>
+                            <label class="checkbox-card">
+                                <input type="checkbox" name="dienstleistungen" value="Sonstiges">
+                                <span>💬 Sonstiges / Beratung</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Ihre Nachricht</label>
+                        <textarea id="message" rows="3" placeholder="Wie können wir Ihnen helfen?"></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="btn-submit">Kostenlos anfragen</button>
+                </form>
+                <div id="formSuccess" class="success-msg">
+                    ✅ Vielen Dank! Ihre Anfrage wurde erfolgreich in unserer Datenbank gespeichert. Wir melden uns
+                    schnellstmöglich bei Ihnen.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Küstenherz - Aurelija. Alle Rechte vorbehalten.</p>
+        <p>www.kuestenherz-wilhelmshaven.de</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
